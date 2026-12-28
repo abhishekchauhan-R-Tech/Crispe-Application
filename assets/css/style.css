@@ -43,7 +43,7 @@ a {
 }
 
 .container {
-  width: 72%;
+  width: 75%;
   margin: 0 auto;
 }
 
@@ -438,6 +438,26 @@ a {
   color: var(--color-primary-dark);
 }
 
+/* About Details */
+
+.about-details {
+  display: flex;
+  gap: 35px;
+  margin-top: 22px;
+}
+
+.about-details strong {
+  font-size: 12px;
+  color: var(--color-dark);
+}
+
+.about-details p {
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+
 /* 8. Footer */
 .site-footer {
   padding-block: 24px;
@@ -465,6 +485,126 @@ a {
 .footer-inner a:last-child:hover {
   color: var(--color-primary);
 }
+
+/* MENU FILTER SIDEBAR */
+
+.menu-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+/* Sidebar */
+.filter-sidebar {
+  padding: 22px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-white);
+}
+
+/* Sidebar Header */
+.filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.filter-header h3 {
+  font-size: 20px;
+}
+
+.filter-header button {
+  border: none;
+  background: none;
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Filter Groups */
+.filter-group {
+  padding-block: 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.filter-group h4 {
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* Checkbox Options */
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: var(--color-text);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.filter-option:last-child {
+  margin-bottom: 0;
+}
+
+.filter-option input {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+/* Price Slider */
+.price-slider {
+  width: 100%;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.price-values {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: var(--color-muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Clear Filter Button */
+.clear-filter-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid var(--color-primary);
+  border-radius: 5px;
+  background: var(--color-white);
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.clear-filter-btn:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+
+@media (max-width:1276px) {
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+}
+
 
 /* 9. Tablet layout */
 @media (max-width: 900px) {
@@ -510,6 +650,18 @@ a {
     grid-column: 2;
     justify-self: start;
   }
+
+
+  .menu-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .filter-sidebar {
+    width: 100%;
+    padding: 20px;
+  }
+
 }
 
 @media (max-width: 840px) {
@@ -523,9 +675,10 @@ a {
     display: flex;
     align-items: center;
     gap: 30px;
-}
+  }
+
   .header-button {
-    gap: 15px;
+    gap: 12px;
   }
 
 }
@@ -535,8 +688,6 @@ a {
   :root {
     --section-space: 58px;
   }
-
-
 
   .header-inner {
     min-height: 68px;
@@ -690,13 +841,25 @@ a {
     align-items: flex-start;
     gap: 10px;
   }
+
+  .menu-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .filter-sidebar {
+    width: 100%;
+  }
+
+
+  .about-details {
+    flex-direction: column;
+    gap: 15px;
+  }
 }
 
 /* 11. Very small mobile screens */
 @media (max-width: 360px) {
-  /* .container {
-    width: calc(100% - 24px);
-  } */
 
   .nav-link {
     font-size: 10px;
